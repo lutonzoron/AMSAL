@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Entre em contato com a AMSAL Music — parcerias, direitos e produções."
+    />
+    <title>Contato | AMSAL Music</title>
+    <link rel="icon" href="assets/img/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="AMSAL Music — início">
+          <img class="brand-mark" src="assets/img/accent.png" alt="" width="160" height="48" />
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Abrir menu"
+        >
+          <span></span>
+        </button>
+
+        <nav class="nav" id="site-nav" aria-label="Principal">
+          <a href="index.html">Home</a>
+          <a href="sobre.html">Sobre Andrew</a>
+          <a href="portfolio.html">Portfólio</a>
+          <a href="contato.html" aria-current="page">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="page-hero">
+        <div class="hero-media" aria-hidden="true">
+          <img
+            src="assets/img/portfolio-bg.jpg"
+            alt=""
+            width="1600"
+            height="700"
+          />
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="page-hero-content">
+          <p class="eyebrow">Fale conosco</p>
+          <h1>Contato</h1>
+          <p>
+            Parcerias, direitos, produções e conteúdos audiovisuais — estamos
+            prontos para ouvir o seu projeto.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-layout">
+          <aside class="contact-card reveal">
+            <p class="section-label">Direto</p>
+            <h2>AMSAL Music</h2>
+            <p class="section-intro" style="margin-bottom: 1.25rem">
+              Prefere escrever direto? Use o e-mail oficial da gravadora.
+            </p>
+            <p>
+              <a href="mailto:g.amsalmusic@gmail.com">g.amsalmusic@gmail.com</a>
+            </p>
+            <p style="margin-top: 1.5rem">
+              <a
+                href="https://www.youtube.com/@AMSAL_Music"
+                target="_blank"
+                rel="noopener noreferrer"
+                >youtube.com/@AMSAL_Music</a
+              >
+            </p>
+          </aside>
+
+          <form class="form reveal" id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Nome</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+              <span class="error" data-error-for="name"></span>
+            </div>
+
+            <div class="field">
+              <label for="email">E-mail</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+              <span class="error" data-error-for="email"></span>
+            </div>
+
+            <div class="field">
+              <label for="phone">Telefone</label>
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                autocomplete="tel"
+                required
+              />
+              <span class="error" data-error-for="phone"></span>
+            </div>
+
+            <div class="field">
+              <label for="message">Deixe sua mensagem</label>
+              <textarea id="message" name="message" required></textarea>
+              <span class="error" data-error-for="message"></span>
+            </div>
+
+            <p class="form-note">
+              Ao enviar, seu aplicativo de e-mail será aberto com a mensagem
+              pronta para
+              <strong>g.amsalmusic@gmail.com</strong> — sem servidor e sem
+              instalação.
+            </p>
+
+            <button class="btn btn-primary" type="submit">Enviar</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/img/logo.png" alt="" width="42" height="42" />
+          <div>
+            <strong>AMSAL Music</strong>
+            <p>Gravadora, editora e produtora independente</p>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="https://www.youtube.com/@AMSAL_Music" target="_blank" rel="noopener noreferrer"
+            >YouTube</a
+          >
+          <a href="mailto:g.amsalmusic@gmail.com">g.amsalmusic@gmail.com</a>
+          <a href="contato.html">Contato</a>
+        </div>
+        <p class="footer-copy">© 2026 AMSAL Music. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
